@@ -9,9 +9,9 @@ while True:
 print("Roll_number:")
 while True:
     try:
-        r=int(input())
-        roll=str(r)
-        if len(roll)!=5:
+        r = int(input())
+        roll = str(r)
+        if len(roll) != 5:
             raise ValueError
         else:
             break
@@ -20,9 +20,9 @@ while True:
 print("scholar no:")
 while True:
     try:
-        scho=int(input())
-        sc=str(scho)
-        if len(sc)!=5:
+        scho = int(input())
+        sc = str(scho)
+        if len(sc) != 5:
             raise ValueError
         else:
             break
@@ -31,8 +31,8 @@ while True:
 print("aadhar no:")
 while True:
     try:
-        aa=int(input())
-        aadh=str(aa)
+        aa = int(input())
+        aadh = str(aa)
         if len(aadh)!=12:
             raise ValueError
         else:
